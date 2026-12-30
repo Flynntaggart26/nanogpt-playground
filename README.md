@@ -1,5 +1,7 @@
 # NanoGPT Playground
 
+> **Learning experiment:** This repository began with an idea and implementation generated using OpenCode. I am still learning the concepts and implementation behind it.
+
 > A character-level GPT built **from mathematics** — a NumPy-only transformer with hand-derived backprop, byte-pair tokenization, and a live browser playground that runs the real exported weights. No PyTorch. No API keys. No black boxes.
 
 [![Live Demo](https://img.shields.io/badge/demo-live-success?style=flat-square)](https://flynntaggart26.github.io/nanogpt-playground/)
